@@ -1,6 +1,8 @@
 {
-  "extends": "@graphprotocol/graph-ts/tsconfig",
   "compilerOptions": {
-    "types": ["@graphprotocol/graph-ts"]
+    "lib": [
+      "es6",
+      "dom" 
+    ],
   }
 }
